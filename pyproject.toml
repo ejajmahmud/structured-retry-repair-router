@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structured-retry-repair-router"
+version = "0.1.0"
+description = "Drives minimal-cost JSON-Schema validation retries by extracting exact JSON-Path failure diagnostics into surgical micro-repair prompts and escalation policies"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+structured-retry-repair-router = "structured_retry_repair_router.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["structured_retry_repair_router*"]
